@@ -9,5 +9,5 @@
 <p align="center"><sub>im new to the fandom. im very passionate about Byakuya Togami.</sub></p>
 
 
-**<p align="center">togafuka dni, other than that i block freely, int.</p>**
+**<p align="center">togafuka dni, other than that i block freely. c+h ok, int.</p>**
 <p align="center"> ✂️ </p>
